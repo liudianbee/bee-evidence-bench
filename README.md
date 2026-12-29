@@ -1,5 +1,7 @@
 # BeeEvidenceBench
 
+[![CI](https://github.com/liudianbee/bee-evidence-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/liudianbee/bee-evidence-bench/actions/workflows/ci.yml)
+
 **Open, citation-verified scientific AI that runs locally.**
 
 BeeEvidenceBench is an early open release from a working research project by
