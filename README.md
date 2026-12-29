@@ -80,6 +80,21 @@ These are exactly the failure modes the benchmark protocol in
 [`docs/benchmark-protocol.md`](docs/benchmark-protocol.md) is designed to
 measure in the open.
 
+## Download (no Python needed)
+
+Single-file `citation-check` executables for Linux (x64), Windows (x64) and
+macOS (Apple Silicon) are built by GitHub Actions and published on the
+[Releases page](https://github.com/liudianbee/bee-evidence-bench/releases/latest).
+Download the executable for your system plus `test_set.json`, then run:
+
+```bash
+./citation-check-linux-x64 test_set.json   # Windows/macOS: use that file name
+```
+
+Results are written to `results.json` next to the executable. The binaries
+are not code-signed, so Windows SmartScreen / macOS Gatekeeper may warn on
+first run; running from source (below) avoids that.
+
 ## Quick start
 
 Run the citation checker on the included acceptance test set
