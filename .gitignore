@@ -1,0 +1,16 @@
+# Local caches and run outputs — never commit
+cache/
+citation-check/cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local checker outputs (the committed results.json is the acceptance run;
+# new local runs should use a different -o filename)
+out.json
+*-local-results.json
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
