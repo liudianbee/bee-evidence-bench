@@ -8,7 +8,8 @@ import argparse, difflib, hashlib, json, re, sys, time, unicodedata
 import urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+BASE = (Path(sys.executable).resolve().parent if getattr(sys, "frozen", False)
+        else Path(__file__).resolve().parent)
 CACHE = BASE / "cache"
 MAILTO = "admin@liudianbee.com"
 UA = f"citation-check/1.0 (mailto:{MAILTO})"
