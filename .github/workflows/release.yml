@@ -24,7 +24,7 @@ jobs:
             asset: citation-check-linux-x64
           - os: windows-latest
             asset: citation-check-windows-x64.exe
-          - os: macos-14
+          - os: macos-15
             asset: citation-check-macos-arm64
     runs-on: ${{ matrix.os }}
     steps:
