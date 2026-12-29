@@ -11,6 +11,12 @@ from pathlib import Path
 BASE = (Path(sys.executable).resolve().parent if getattr(sys, "frozen", False)
         else Path(__file__).resolve().parent)
 CACHE = BASE / "cache"
+# Windows consoles may default to cp1252/GBK and crash on Chinese output.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
 MAILTO = "admin@liudianbee.com"
 UA = f"citation-check/1.0 (mailto:{MAILTO})"
 
