@@ -1,0 +1,13 @@
+{
+    "_note": "SYNTHETIC EXAMPLE ONLY. This record, its DOI, title, claim, and quote are invented to illustrate the extraction format. It does not describe a real paper or real data.",
+    "claim": "Colonies receiving the fictional treatment showed a higher fictional outcome score than control colonies.",
+    "doi": "10.0000/synthetic.example.0001",
+    "effect": {
+        "measure": "mean difference in outcome index (synthetic)",
+        "unit": "index points",
+        "value": 3.3
+    },
+    "sample_size": 24,
+    "title": "Synthetic example: effects of a fictional treatment on a fictional bee colony outcome",
+    "verbatim_quote": "Treated colonies scored 12.4 on the outcome index compared with 9.1 for controls (synthetic sentence, not from any real paper)."
+}
