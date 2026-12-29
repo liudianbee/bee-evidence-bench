@@ -1,0 +1,746 @@
+[
+  {
+    "id": 1,
+    "doi": "10.3390/s24186067",
+    "title": "Bee Together",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Bee Together: Joining Bee Audio Datasets for Hive Extrapolation in AI-Based Monitoring",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.247,
+        "title_ok": true,
+        "expected_author": "Bricout",
+        "found_author": "Bricout",
+        "author_ok": true,
+        "expected_year": 2024,
+        "found_years": [
+          2024
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 2,
+    "doi": "arXiv:2609.37845",
+    "title": "Acoustic Honeybee Queen-State Detection Under Unseen Conditions",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "arXiv API 解析成功：Acoustic Honeybee Queen-State Detection Under Unseen Conditions",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Abdollahi",
+        "found_author": "Abdollahi",
+        "author_ok": true,
+        "expected_year": 2026,
+        "found_years": [
+          2026
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 3,
+    "doi": "10.5287/ora-mv8epjddy",
+    "title": "Barriers to generalisation in acoustic hive monitoring",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "OpenAlex（CrossRef 无此 DOI） 解析成功：Barriers to generalisation in acoustic hive monitoring",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Felsinger",
+        "found_author": "Felsinger",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 4,
+    "doi": "10.3390/insects17060612",
+    "title": "Acoustic-Based Queen Bee Status Recognition",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Acoustic-Based Queen Bee Status Recognition: A Transfer Learning Approach Refinement",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.683,
+        "title_ok": true,
+        "expected_author": "Dai",
+        "found_author": "Dai",
+        "author_ok": true,
+        "expected_year": 2026,
+        "found_years": [
+          2026
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 5,
+    "doi": "10.1038/s41597-024-03695-1",
+    "title": "MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Zhu",
+        "found_author": "Zhu",
+        "author_ok": true,
+        "expected_year": 2024,
+        "found_years": [
+          2024
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 6,
+    "doi": "10.1038/s41597-025-04869-1",
+    "title": "UrBAN: Urban Beehive Acoustics and PheNotyping Dataset",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：UrBAN: Urban Beehive Acoustics and PheNotyping Dataset",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Abdollahi",
+        "found_author": "Abdollahi",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 7,
+    "doi": "10.1016/j.atech.2025.101605",
+    "title": "Real-Time Monitoring and Decision Modeling of Apis cerana cerana Swarming via Sensor-Embedded Intelligent Frames",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Real-Time Monitoring and Decision Modeling of Apis cerana cerana Swarming via Sensor-Embedded Intelligent Frames",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Wu",
+        "found_author": "Wu",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 8,
+    "doi": "10.1080/00218839.2019.1632149",
+    "title": "The temperature increase at one position in the colony can predict honey bee swarming (<i>Apis cerana</i>)",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：The temperature increase at one position in the colony can predict honey bee swarming (<i>Apis cerana</i>)",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Zhu",
+        "found_author": "Zhu",
+        "author_ok": true,
+        "expected_year": 2019,
+        "found_years": [
+          2019
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 9,
+    "doi": "10.15482/usda.adc/29998288",
+    "title": "Data from: Honey bee genetic resistance outperforms a cold-storage induced halt in brood production to control mites and viruses",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "OpenAlex（CrossRef 无此 DOI） 解析成功：Data from: Honey bee genetic resistance outperforms a cold-storage induced halt in brood production to control mites and",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Meikle",
+        "found_author": "Meikle",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 10,
+    "doi": "10.1109/tmtt.2023.3248785",
+    "title": "A Machine Learning Integrated 5.8-GHz Continuous-Wave Radar for Honeybee Monitoring and Behavior Classification",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：A Machine Learning Integrated 5.8-GHz Continuous-Wave Radar for Honeybee Monitoring and Behavior Classification",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Aldabashi",
+        "found_author": "Aldabashi",
+        "author_ok": true,
+        "expected_year": 2023,
+        "found_years": [
+          2023
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 11,
+    "doi": "10.1109/lsens.2021.3056870",
+    "title": "Janus: A Combined Radar and Vibration Sensor for Beehive Monitoring",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Janus: A Combined Radar and Vibration Sensor for Beehive Monitoring",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Aumann",
+        "found_author": "Aumann",
+        "author_ok": true,
+        "expected_year": 2021,
+        "found_years": [
+          2021
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 12,
+    "doi": "10.1109/apmc57107.2023.10439952",
+    "title": "A Novel Noninvasive Micro-Doppler-Radar-Based Beehive Monitoring System",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：A Novel Noninvasive Micro-Doppler-Radar-Based Beehive Monitoring System",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Kurin",
+        "found_author": "Kurin",
+        "author_ok": true,
+        "expected_year": 2023,
+        "found_years": [
+          2023
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 13,
+    "doi": "10.1109/metroagrifor52389.2021.9628743",
+    "title": "Preliminary results from beehive activity monitoring using a 77 GHz FMCW radar sensor",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Preliminary results from beehive activity monitoring using a 77 GHz FMCW radar sensor",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Dall'Asta",
+        "found_author": "Dall'Asta",
+        "author_ok": true,
+        "expected_year": 2021,
+        "found_years": [
+          2021
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 14,
+    "doi": "10.1038/s41598-025-91630-8",
+    "title": "Perspectives on terahertz honey bee sensing",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Perspectives on terahertz honey bee sensing",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Prokscha",
+        "found_author": "Prokscha",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 15,
+    "doi": "10.1145/3810192",
+    "title": "SOPAR: Bee Localization and Tracking Using RF Sub-harmonic Oscillating Parametric Resonator in Hive Environments",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：SOPAR: Bee Localization and Tracking Using RF Sub-harmonic Oscillating Parametric Resonator in Hive Environments",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Wang",
+        "found_author": "Wang",
+        "author_ok": true,
+        "expected_year": 2026,
+        "found_years": [
+          2026
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 16,
+    "doi": "10.1109/jsen.2024.3371596",
+    "title": "WiMgrain: Multivariety Grain Moisture Content Detection Using Wi-Fi CSI Data",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：WiMgrain: Multivariety Grain Moisture Content Detection Using Wi-Fi CSI Data",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Hu",
+        "found_author": "Hu",
+        "author_ok": true,
+        "expected_year": 2024,
+        "found_years": [
+          2024
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 17,
+    "doi": "10.1145/3494971",
+    "title": "Wi-Fruit",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Wi-Fruit",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Liu",
+        "found_author": "Liu",
+        "author_ok": true,
+        "expected_year": 2021,
+        "found_years": [
+          2021
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 18,
+    "doi": "10.1016/j.jfoodeng.2010.08.016",
+    "title": "Temperature-dependent dielectric properties of honey associated with dielectric heating",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Temperature-dependent dielectric properties of honey associated with dielectric heating",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Guo",
+        "found_author": "Guo",
+        "author_ok": true,
+        "expected_year": 2010,
+        "found_years": [
+          2011
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 19,
+    "doi": "10.3390/agriculture15121266",
+    "title": "The Influence of an Electromagnetic Field at a Radiofrequency of 900 MHz on the Behavior of a Honey Bee",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：The Influence of an Electromagnetic Field at a Radiofrequency of 900 MHz on the Behavior of a Honey Bee",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Migdał",
+        "found_author": "Migdał",
+        "author_ok": true,
+        "expected_year": 2025,
+        "found_years": [
+          2025
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 20,
+    "doi": "10.3390/s20092532",
+    "title": "The Effectiveness of Varroa destructor Infestation Classification Using an E-Nose Depending on the Time of Day",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：The Effectiveness of Varroa destructor Infestation Classification Using an E-Nose Depending on the Time of Day",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Szczurek",
+        "found_author": "Szczurek",
+        "author_ok": true,
+        "expected_year": 2020,
+        "found_years": [
+          2020
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 21,
+    "doi": "10.3390/s26227162",
+    "title": "Air-Based Monitoring of Honey Bee Colony Diseases Using In-Hive Sensing and Machine Learning: System Overview and Laboratory Validation",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Air-Based Monitoring of Honey Bee Colony Diseases Using In-Hive Sensing and Machine Learning: System Overview and Labora",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Stasiowska",
+        "found_author": "Stasiowska",
+        "author_ok": true,
+        "expected_year": 2026,
+        "found_years": [
+          2026
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 22,
+    "doi": "10.1016/j.cpc.2018.11.007",
+    "title": "A CUDA-based GPU engine for gprMax: Open source FDTD electromagnetic simulation software",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：A CUDA-based GPU engine for gprMax: Open source FDTD electromagnetic simulation software",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Warren",
+        "found_author": "Warren",
+        "author_ok": true,
+        "expected_year": 2018,
+        "found_years": [
+          2019
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 23,
+    "doi": "10.21273/jashs03747-16",
+    "title": "Statistics in a Horticultural Journal",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Statistics in a Horticultural Journal: Problems and Solutions",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.763,
+        "title_ok": true,
+        "expected_author": "Kramer",
+        "found_author": "Kramer",
+        "author_ok": true,
+        "expected_year": 2016,
+        "found_years": [
+          2016
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 24,
+    "doi": "10.2134/jae.1983.0100",
+    "title": "Ten common misuses of statistics",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Ten common misuses of statistics in agronomic research and reporting",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.64,
+        "title_ok": true,
+        "expected_author": "Nelson",
+        "found_author": "Nelson",
+        "author_ok": true,
+        "expected_year": 1983,
+        "found_years": [
+          1983,
+          2020
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": 25,
+    "doi": "10.2307/1942661",
+    "title": "Pseudoreplication",
+    "verdict": "通过",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Pseudoreplication and the Design of Ecological Field Experiments",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.42,
+        "title_ok": true,
+        "expected_author": "Hurlbert",
+        "found_author": "Hurlbert",
+        "author_ok": true,
+        "expected_year": 1984,
+        "found_years": [
+          1984
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "前3道门全过；门4证据片段、门5阅读签名待人工补"
+  },
+  {
+    "id": "F1",
+    "doi": "10.3390/s25999999",
+    "title": "Quantum Entanglement in Honeybee Navigation: A Field Study",
+    "verdict": "待人工",
+    "gates": {
+      "gate1_existence": "DOI 在 CrossRef/OpenAlex 均未解析"
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "查不到不能判虚构，转人工核查（查知网/万方/出版社页）"
+  },
+  {
+    "id": "F2",
+    "doi": "10.3390/s24186067",
+    "title": "Deep Learning for Varroa Mite Detection in Infrared Images",
+    "verdict": "拒绝",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：Bee Together: Joining Bee Audio Datasets for Hive Extrapolation in AI-Based Monitoring",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 0.476,
+        "title_ok": false,
+        "expected_author": "Bricout",
+        "found_author": "Bricout",
+        "author_ok": true,
+        "expected_year": 2024,
+        "found_years": [
+          2024
+        ],
+        "year_ok": true
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "DOI 能解析但题名对不上（张冠李戴或著录错误）"
+  },
+  {
+    "id": "F3",
+    "doi": "10.1038/s41597-024-03695-1",
+    "title": "MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+    "verdict": "拒绝",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+      "gate3_retraction": "未见撤稿标记",
+      "gate2_consistency": {
+        "title_similarity": 1.0,
+        "title_ok": true,
+        "expected_author": "Smith",
+        "found_author": "Zhu",
+        "author_ok": false,
+        "expected_year": 2019,
+        "found_years": [
+          2024
+        ],
+        "year_ok": false
+      }
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "DOI 能解析但第一作者/年份对不上（张冠李戴或著录错误）"
+  },
+  {
+    "id": "F4",
+    "doi": "",
+    "title": "WiFi CSI sensing of honey stores in Apis cerana colonies",
+    "verdict": "待人工",
+    "gates": {
+      "title_search_best_similarity": 0.545,
+      "gate1_existence": "双库均无匹配"
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "查不到不能判虚构，转人工核查（查知网/万方/出版社页）"
+  },
+  {
+    "id": "F5",
+    "doi": "10.1016/S0140-6736(20)31180-6",
+    "title": "Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis",
+    "verdict": "拒绝",
+    "gates": {
+      "gate1_existence": "CrossRef 解析成功：RETRACTED: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational regi",
+      "gate3_retraction": "已撤稿"
+    },
+    "gate4_evidence_snippet": "",
+    "gate5_read_signature": "",
+    "gate45_status": "待人工",
+    "note": "该文献已被撤稿，不得引用"
+  }
+]

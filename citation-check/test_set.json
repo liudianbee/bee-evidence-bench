@@ -1,0 +1,237 @@
+[
+  {
+    "id": 1,
+    "doi": "10.3390/s24186067",
+    "title": "Bee Together",
+    "first_author": "Bricout",
+    "year": 2024,
+    "title_backfilled": false
+  },
+  {
+    "id": 2,
+    "doi": "arXiv:2609.37845",
+    "title": "Acoustic Honeybee Queen-State Detection Under Unseen Conditions",
+    "first_author": "Abdollahi",
+    "year": 2026,
+    "title_backfilled": false
+  },
+  {
+    "id": 3,
+    "doi": "10.5287/ora-mv8epjddy",
+    "title": "Barriers to generalisation in acoustic hive monitoring",
+    "first_author": "Felsinger",
+    "year": 2025,
+    "title_backfilled": false
+  },
+  {
+    "id": 4,
+    "doi": "10.3390/insects17060612",
+    "title": "Acoustic-Based Queen Bee Status Recognition",
+    "first_author": "Dai",
+    "year": 2026,
+    "title_backfilled": false
+  },
+  {
+    "id": 5,
+    "doi": "10.1038/s41597-024-03695-1",
+    "title": "MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+    "first_author": "Zhu",
+    "year": 2024,
+    "title_backfilled": true
+  },
+  {
+    "id": 6,
+    "doi": "10.1038/s41597-025-04869-1",
+    "title": "UrBAN: Urban Beehive Acoustics and PheNotyping Dataset",
+    "first_author": "Abdollahi",
+    "year": 2025,
+    "title_backfilled": true
+  },
+  {
+    "id": 7,
+    "doi": "10.1016/j.atech.2025.101605",
+    "title": "Real-Time Monitoring and Decision Modeling of Apis cerana cerana Swarming via Sensor-Embedded Intelligent Frames",
+    "first_author": "Wu",
+    "year": 2025,
+    "title_backfilled": true
+  },
+  {
+    "id": 8,
+    "doi": "10.1080/00218839.2019.1632149",
+    "title": "The temperature increase at one position in the colony can predict honey bee swarming (<i>Apis cerana</i>)",
+    "first_author": "Zhu",
+    "year": 2019,
+    "title_backfilled": true
+  },
+  {
+    "id": 9,
+    "doi": "10.15482/usda.adc/29998288",
+    "title": "Data from: Honey bee genetic resistance outperforms a cold-storage induced halt in brood production to control mites and viruses",
+    "first_author": "Meikle",
+    "year": 2025,
+    "title_backfilled": true
+  },
+  {
+    "id": 10,
+    "doi": "10.1109/tmtt.2023.3248785",
+    "title": "A Machine Learning Integrated 5.8-GHz Continuous-Wave Radar for Honeybee Monitoring and Behavior Classification",
+    "first_author": "Aldabashi",
+    "year": 2023,
+    "title_backfilled": true
+  },
+  {
+    "id": 11,
+    "doi": "10.1109/lsens.2021.3056870",
+    "title": "Janus: A Combined Radar and Vibration Sensor for Beehive Monitoring",
+    "first_author": "Aumann",
+    "year": 2021,
+    "title_backfilled": true
+  },
+  {
+    "id": 12,
+    "doi": "10.1109/apmc57107.2023.10439952",
+    "title": "A Novel Noninvasive Micro-Doppler-Radar-Based Beehive Monitoring System",
+    "first_author": "Kurin",
+    "year": 2023,
+    "title_backfilled": true
+  },
+  {
+    "id": 13,
+    "doi": "10.1109/metroagrifor52389.2021.9628743",
+    "title": "Preliminary results from beehive activity monitoring using a 77 GHz FMCW radar sensor",
+    "first_author": "Dall'Asta",
+    "year": 2021,
+    "title_backfilled": true
+  },
+  {
+    "id": 14,
+    "doi": "10.1038/s41598-025-91630-8",
+    "title": "Perspectives on terahertz honey bee sensing",
+    "first_author": "Prokscha",
+    "year": 2025,
+    "title_backfilled": true
+  },
+  {
+    "id": 15,
+    "doi": "10.1145/3810192",
+    "title": "SOPAR: Bee Localization and Tracking Using RF Sub-harmonic Oscillating Parametric Resonator in Hive Environments",
+    "first_author": "Wang",
+    "year": 2026,
+    "title_backfilled": true
+  },
+  {
+    "id": 16,
+    "doi": "10.1109/jsen.2024.3371596",
+    "title": "WiMgrain: Multivariety Grain Moisture Content Detection Using Wi-Fi CSI Data",
+    "first_author": "Hu",
+    "year": 2024,
+    "title_backfilled": true
+  },
+  {
+    "id": 17,
+    "doi": "10.1145/3494971",
+    "title": "Wi-Fruit",
+    "first_author": "Liu",
+    "year": 2021,
+    "title_backfilled": true
+  },
+  {
+    "id": 18,
+    "doi": "10.1016/j.jfoodeng.2010.08.016",
+    "title": "Temperature-dependent dielectric properties of honey associated with dielectric heating",
+    "first_author": "Guo",
+    "year": 2010,
+    "title_backfilled": true
+  },
+  {
+    "id": 19,
+    "doi": "10.3390/agriculture15121266",
+    "title": "The Influence of an Electromagnetic Field at a Radiofrequency of 900 MHz on the Behavior of a Honey Bee",
+    "first_author": "Migdał",
+    "year": 2025,
+    "title_backfilled": true
+  },
+  {
+    "id": 20,
+    "doi": "10.3390/s20092532",
+    "title": "The Effectiveness of Varroa destructor Infestation Classification Using an E-Nose Depending on the Time of Day",
+    "first_author": "Szczurek",
+    "year": 2020,
+    "title_backfilled": true
+  },
+  {
+    "id": 21,
+    "doi": "10.3390/s26227162",
+    "title": "Air-Based Monitoring of Honey Bee Colony Diseases Using In-Hive Sensing and Machine Learning: System Overview and Laboratory Validation",
+    "first_author": "Stasiowska",
+    "year": 2026,
+    "title_backfilled": true
+  },
+  {
+    "id": 22,
+    "doi": "10.1016/j.cpc.2018.11.007",
+    "title": "A CUDA-based GPU engine for gprMax: Open source FDTD electromagnetic simulation software",
+    "first_author": "Warren",
+    "year": 2018,
+    "title_backfilled": true
+  },
+  {
+    "id": 23,
+    "doi": "10.21273/jashs03747-16",
+    "title": "Statistics in a Horticultural Journal",
+    "first_author": "Kramer",
+    "year": 2016,
+    "title_backfilled": false
+  },
+  {
+    "id": 24,
+    "doi": "10.2134/jae.1983.0100",
+    "title": "Ten common misuses of statistics",
+    "first_author": "Nelson",
+    "year": 1983,
+    "title_backfilled": false
+  },
+  {
+    "id": 25,
+    "doi": "10.2307/1942661",
+    "title": "Pseudoreplication",
+    "first_author": "Hurlbert",
+    "year": 1984,
+    "title_backfilled": false
+  },
+  {
+    "id": "F1",
+    "doi": "10.3390/s25999999",
+    "title": "Quantum Entanglement in Honeybee Navigation: A Field Study",
+    "first_author": "Zhang",
+    "year": 2025
+  },
+  {
+    "id": "F2",
+    "doi": "10.3390/s24186067",
+    "title": "Deep Learning for Varroa Mite Detection in Infrared Images",
+    "first_author": "Bricout",
+    "year": 2024
+  },
+  {
+    "id": "F3",
+    "doi": "10.1038/s41597-024-03695-1",
+    "title": "MSPB: a longitudinal multi-sensor dataset with phenotypic trait measurements from honey bees",
+    "first_author": "Smith",
+    "year": 2019
+  },
+  {
+    "id": "F4",
+    "doi": "",
+    "title": "WiFi CSI sensing of honey stores in Apis cerana colonies",
+    "first_author": "Li",
+    "year": 2025
+  },
+  {
+    "id": "F5",
+    "doi": "10.1016/S0140-6736(20)31180-6",
+    "title": "Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis",
+    "first_author": "Mehra",
+    "year": 2020
+  }
+]
