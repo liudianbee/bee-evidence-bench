@@ -18,7 +18,7 @@ def fetch(url):
     key = hashlib.sha256(url.encode()).hexdigest()[:24]
     f = CACHE / f"{key}.json"
     if f.exists():
-        return json.loads(f.read_text())
+        return json.loads(f.read_text(encoding="utf-8"))
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     time.sleep(0.25)
     try:
@@ -29,7 +29,7 @@ def fetch(url):
         out = {"status": e.code, "data": None}
     except Exception as e:
         out = {"status": 0, "data": None, "error": str(e)}
-    f.write_text(json.dumps(out, ensure_ascii=False))
+    f.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     return out
 
 def fetch_text(url):
@@ -37,7 +37,7 @@ def fetch_text(url):
     key = hashlib.sha256(url.encode()).hexdigest()[:24]
     f = CACHE / f"{key}.txt"
     if f.exists():
-        return f.read_text()
+        return f.read_text(encoding="utf-8")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     time.sleep(0.25)
     try:
@@ -45,7 +45,7 @@ def fetch_text(url):
             txt = r.read().decode(errors="replace")
     except Exception as e:
         txt = f"ERROR: {e}"
-    f.write_text(txt)
+    f.write_text(txt, encoding="utf-8")
     return txt
 
 def norm(s):
@@ -207,13 +207,13 @@ def main():
     ap.add_argument("input", help="输入 JSON（列表）")
     ap.add_argument("-o", "--output", default=str(BASE / "results.json"))
     args = ap.parse_args()
-    items = json.loads(Path(args.input).read_text())
+    items = json.loads(Path(args.input).read_text(encoding="utf-8"))
     results = []
     for it in items:
         r = check_one(it)
         results.append(r)
         print(f"{r['id']}: {r['verdict']} — {r['note']}")
-    Path(args.output).write_text(json.dumps(results, ensure_ascii=False, indent=2))
+    Path(args.output).write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     from collections import Counter
     print(Counter(r["verdict"] for r in results))
 
