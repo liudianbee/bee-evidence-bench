@@ -1,0 +1,87 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Tag to create a GitHub Release for (e.g. v0.1.0). Leave empty to only build artifacts."
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            asset: citation-check-linux-x64
+          - os: windows-latest
+            asset: citation-check-windows-x64.exe
+          - os: macos-latest
+            asset: citation-check-macos-arm64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PyInstaller
+        run: python -m pip install "pyinstaller==6.*"
+      - name: Build single-file executable
+        shell: bash
+        run: |
+          python -m PyInstaller --onefile --name citation-check citation-check/check.py
+          mkdir -p dist-assets
+          if [ -f dist/citation-check.exe ]; then
+            cp dist/citation-check.exe "dist-assets/${{ matrix.asset }}"
+          else
+            cp dist/citation-check "dist-assets/${{ matrix.asset }}"
+          fi
+          ls -lh dist-assets
+      - name: Smoke test the executable
+        shell: bash
+        run: ./dist-assets/${{ matrix.asset }} --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.asset }}
+          path: dist-assets/${{ matrix.asset }}
+
+  release:
+    name: Publish GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/') || inputs.release_tag != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist-assets
+          merge-multiple: true
+      - name: Create release and upload executables
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag || github.ref_name }}
+        run: |
+          cp citation-check/test_set.json dist-assets/test_set.json
+          ls -lh dist-assets
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-assets/* --clobber
+          else
+            gh release create "$TAG" dist-assets/* \
+              --target "$GITHUB_SHA" \
+              --title "citation-check $TAG" \
+              --notes "Single-file citation-check executables for Linux (x64), Windows (x64) and macOS (Apple Silicon), built by GitHub Actions with PyInstaller. No Python installation needed.
+
+          Usage: download the executable for your system plus test_set.json, then run:
+              ./citation-check-linux-x64 test_set.json
+          (use the Windows/macOS file name on those systems; results are written to results.json next to the executable)
+
+          Note: the executables are not code-signed, so Windows SmartScreen / macOS Gatekeeper may warn on first run. The source is in citation-check/check.py if you prefer to run it with Python."
+          fi
